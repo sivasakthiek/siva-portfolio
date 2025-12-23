@@ -75,7 +75,7 @@
   .side-img img {
     position: absolute;
     width: 300px;
-    top: 140px;
+    top: 100px;
     left: calc(50% - 150px);
     display: block;
   }
@@ -85,7 +85,8 @@
 @media (max-width: 480px) {
   .side-img img {
     width: 220px;
-    margin-top: 200px !important;
+   margin-top: 20px;
+    left: calc(50% - 110px);
   }
 
   .hero h1 {
