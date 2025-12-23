@@ -83,7 +83,6 @@
     max-width: 340px;
   }
 }
-
 /* ================= MOBILE ================= */
 @media (max-width: 768px) {
   .home-container {
@@ -95,9 +94,9 @@
     text-align: center;
   }
 
-  .side-img img {
-    max-width: 280px;
-    margin-bottom: 30px;
+  /* 🔥 HIDE IMAGE ON MOBILE */
+  .side-img {
+    display: none;
   }
 
   .hero h1 {
@@ -109,17 +108,3 @@
   }
 }
 
-/* ================= SMALL MOBILE ================= */
-@media (max-width: 480px) {
-  .side-img img {
-    max-width: 220px;
-  }
-
-  .hero h1 {
-    font-size: 28px;
-  }
-
-  .hero p {
-    font-size: 15px;
-  }
-}
