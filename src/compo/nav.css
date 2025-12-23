@@ -1,0 +1,115 @@
+/* ===== HEADER ===== */
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sekuya&family=Shadows+Into+Light+Two&display=swap');
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background-color: white;
+  height: 120px;
+}
+
+/* Logo */
+.logo h1 {
+  font-size: 33px;
+  color: #c2185b;
+ font-family: "Coiny", system-ui;
+  font-weight: 400;
+  letter-spacing: 2px;
+  font-style: normal;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  color: #333;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links a.active {
+  color: #c2185b;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #c2185b;
+}
+
+/* ===== HAMBURGER ===== */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 26px;
+  height: 3px;
+  background: #c2185b;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* ===== MOBILE VIEW ===== */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+  .header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background-color: white;
+  height: 120px;
+}
+
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    background: white;
+    padding: 20px 0;
+    transform: translateY(-120%);
+    transition: 0.4s ease;
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+  }
+}
+
+/* ===== HAMBURGER ANIMATION ===== */
+.menu-toggle.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.menu-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
